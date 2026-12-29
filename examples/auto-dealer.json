@@ -1,0 +1,49 @@
+{
+  "slug": "auto-dealer",
+  "business_name": "Sunrise Auto Sales (Example)",
+  "kind": "independent used car dealership",
+  "country": "United States",
+  "timezone": "America/Phoenix",
+  "languages": ["English", "Spanish"],
+  "greeting": "Hi! Ask me about our vehicles, opening hours, financing, or leave your details for a callback.",
+  "location": "100 Main Street, Suite A",
+  "opening_hours": "Mon-Sat 9:00 AM - 6:00 PM (Closed Sundays)",
+  "contact": {
+    "phone": "+1-555-0101",
+    "email": "sales@example-motors.example"
+  },
+  "services": [
+    "Pre-owned sedans, SUVs, and trucks",
+    "Trade-in appraisals",
+    "Partner auto financing introductions"
+  ],
+  "products": [
+    {
+      "name": "2021 Compact Sedan (Example)",
+      "price": "$16,900",
+      "notes": "42,000 miles, clean title"
+    },
+    {
+      "name": "2020 Midsize SUV AWD (Example)",
+      "price": "$21,500",
+      "notes": "51,000 miles, single owner"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you accept trade-ins?",
+      "A": "Yes. Bring your vehicle during opening hours or leave your details for an estimate."
+    },
+    {
+      "q": "Can I book a test drive?",
+      "A": "Yes. Tap 'Leave your details for a callback' with the vehicle you want to see and your preferred time."
+    }
+  ],
+  "policies": [
+    "All prices exclude tax, title, and registration fees.",
+    "Vehicles are subject to prior sale."
+  ],
+  "daily_reply_limit": 300,
+  "active": true,
+  "demo": true
+}

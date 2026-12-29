@@ -1,0 +1,36 @@
+{
+  "slug": "safari-lodge",
+  "business_name": "Savannah Horizon Lodge (Example)",
+  "kind": "boutique safari lodge and tour operator",
+  "country": "Tanzania",
+  "timezone": "Africa/Dar_es_Salaam",
+  "languages": ["English", "Swahili"],
+  "greeting": "Karibu! Ask about our safari packages, seasons, or leave your dates for a custom itinerary.",
+  "location": "Northern Safari Circuit",
+  "opening_hours": "Reservations desk: Mon-Sat 8:00 AM - 6:00 PM EAT",
+  "contact": {
+    "phone": "+1-555-0103",
+    "email": "bookings@example-lodge.example"
+  },
+  "services": [
+    "Private guided game drives",
+    "Airport transfers",
+    "Custom multi-day safari itineraries"
+  ],
+  "products": [
+    {
+      "name": "3-Day Classic Safari Package (Example)",
+      "price": "From $1,250 per person",
+      "notes": "Full board, private 4x4 vehicle"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is the best time to visit?",
+      "A": "June to October offers dry-season wildlife viewing; January to March is popular for calving season."
+    }
+  ],
+  "daily_reply_limit": 300,
+  "active": true,
+  "demo": true
+}

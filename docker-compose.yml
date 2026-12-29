@@ -1,0 +1,11 @@
+services:
+  receptionist:
+    build: .
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    volumes:
+      - ./examples:/app/examples:ro
+      - ./data:/data
+    restart: unless-stopped

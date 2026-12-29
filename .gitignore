@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+leads.jsonl
+*.jsonl
+*.exe
+orleon-receptionist
+*.key
+*.pem
+business.json
+dist/
+coverage.out

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: orleon-receptionist
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: CONFIG_PATH
+        value: /app/examples/auto-dealer.json
+      - key: AI_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: AI_MODEL
+        value: llama-3.1-8b-instant
+      - key: AI_API_KEY
+        sync: false
+      - key: WEBHOOK_URL
+        sync: false

@@ -1,0 +1,43 @@
+{
+  "slug": "dental-clinic",
+  "business_name": "Harborview Dental Clinic (Example)",
+  "kind": "family dental practice",
+  "country": "United Kingdom",
+  "timezone": "Europe/London",
+  "languages": ["English"],
+  "greeting": "Hello! Ask about our dental treatments, hours, or leave your details to request an appointment.",
+  "location": "25 High Street",
+  "opening_hours": "Mon-Fri 8:30 AM - 5:30 PM, Sat 9:00 AM - 1:00 PM",
+  "contact": {
+    "phone": "+44-20-7946-0102",
+    "email": "care@example-dental.example"
+  },
+  "services": [
+    "Routine check-ups and hygiene",
+    "Teeth whitening and fillings",
+    "Emergency same-day dental care"
+  ],
+  "products": [
+    {
+      "name": "New Patient Consultation",
+      "price": "From £65",
+      "notes": "Includes exam and treatment plan"
+    },
+    {
+      "name": "Scale and Polish",
+      "price": "From £75"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you see emergency patients?",
+      "A": "Yes, we reserve daily emergency slots. Please call or leave your details and we will confirm availability."
+    }
+  ],
+  "restrictions": [
+    "Never diagnose dental conditions or recommend medication; always refer clinical questions to the dentist."
+  ],
+  "daily_reply_limit": 300,
+  "active": true,
+  "demo": true
+}
