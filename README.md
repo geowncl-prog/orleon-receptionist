@@ -9,12 +9,19 @@ It answers customer questions **strictly from facts you approve** (hours, locati
 
 ---
 
-## Key Features
-- **Fact-Only Grounding:** Refuses to hallucinate prices, inventory, discounts, hours, or medical/legal/financial advice.
-- **Callback Lead Capture:** Built-in `"Leave your details for a callback"` form with consent checkbox and bot honeypot.
-- **Bring Your Own Free AI Key (BYOK):** Works with **Groq (free tier)**, **Google Gemini AI Studio (free tier)**, **OpenRouter**, **OpenAI**, or **local Ollama** — zero platform lock-in. Runs cleanly in human-handoff mode even without an API key.
-- **Hardened by Default:** Strict CSP headers, `html/template` escaping, `textContent`-only rendering, client `system`-role rejection, 64 KB body limit, per-IP rate limiting, daily reply ceiling, and SSRF protection on outbound URLs.
-- **Zero Dependencies:** Single static Go binary (<12 MB) or Docker container.
+## Verified Features
+- **Fact-Only Grounding:** Refuses to invent prices, stock, discounts, hours, or medical/legal/financial advice.
+- **Callback Lead Capture:** Built-in `"Leave your details for a callback"` form with explicit consent checkbox, bot honeypot, and after-hours flagging.
+- **Bring Your Own AI Key (BYOK):** Connects to any OpenAI-compatible chat completions endpoint (such as Groq, Google Gemini AI Studio, OpenRouter, OpenAI, or local Ollama).
+- **Hardened by Default:** Strict CSP headers, `html/template` escaping, `textContent`-only rendering, client `system`-role rejection, 64 KB body cap, per-IP rate limiting, daily reply cap, and SSRF protection on outbound URLs.
+- **Zero Dependencies:** Single static Go binary or Docker container (`go 1.27.5` stdlib only).
+
+---
+
+## AI Usage Costs & Provider Limits
+- **Zero Platform-Funded AI:** This open-source edition never includes shared ORLEON API keys or hosted AI proxies. You supply and manage your own AI provider account (`AI_API_KEY`).
+- **Free Tiers & Paid Providers:** Providers such as Groq, Google Gemini AI Studio, and OpenRouter offer free tiers subject to their own rate limits, daily quotas, model availability, and terms of service; higher traffic requires a paid plan with your chosen provider or running local models on your own hardware (e.g., Ollama with `ALLOW_LOCAL_AI=true`).
+- **Built-In Cost & Quota Safeguards:** Each business config enforces `daily_reply_limit` (default `300` AI replies/UTC day). If `AI_API_KEY` is omitted, a provider quota is exceeded, or the daily cap is reached, the chat gracefully falls back to your human contact details while callback lead capture continues working at zero AI cost.
 
 ---
 
@@ -23,7 +30,7 @@ It answers customer questions **strictly from facts you approve** (hours, locati
 ### Option 1: Docker Compose
 ```bash
 cp .env.example .env
-# Add your own free AI_API_KEY (e.g. Groq or Gemini AI Studio) in .env
+# Add your own AI_API_KEY (e.g., Groq or Gemini AI Studio) in .env
 docker compose up --build
 ```
 Open **http://localhost:8080/a/auto-dealer** in your browser.
@@ -57,20 +64,19 @@ Point `CONFIG_PATH` to a single `.json` file or a folder of `.json` files.
 
 ---
 
-## Free Self-Hosted vs. Managed ORLEON Agents
+## Self-Hosted (Free) vs. Managed ORLEON Agents
 
-Want a receptionist live in **3 days** with **zero servers, zero API keys, and WhatsApp + Phone AI**?
+Prefer a hosted setup without managing servers, configuration files, or API keys?
 
 | Capability | Open-Source Self-Hosted (Free) | Managed **ORLEON Agents** ([orleon.site/agents](https://orleon.site/agents?utm_source=github-readme)) |
 |---|---|---|
-| Website AI Chat & Callback Form | Included (self-hosted) | Managed hosting + 3-day done-for-you setup |
-| AI Provider & Uptime | Bring your own API key | Managed multi-provider failover & cost caps |
-| Lead Storage & Alerts | Local `leads.jsonl` / Webhook / DIY Resend | Managed Owner Inbox, status pipeline & ROI metrics |
-| **WhatsApp Business AI** | Not included | **Included** |
-| **AI Phone Receptionist** | Not included | **Included** |
-| Multi-Branch & Custom Branding | `"Powered by ORLEON"` footer | White-label & dedicated support |
+| Website AI Chat & Callback Form | Included (self-hosted) | Included (hosted & maintained for you) |
+| Business Fact Setup | DIY JSON configuration | Done-for-you onboarding & updates |
+| AI Provider & Quotas | Bring your own API key (subject to provider limits) | Managed by ORLEON |
+| Lead Alerts | Local `leads.jsonl`, HTTPS webhook, or DIY Resend key | Instant owner email alerts (with after-hours flagging) |
+| Hosting & Maintenance | Self-hosted (Docker / binary / your cloud) | Managed hosting & support |
 
-Learn more or try a live managed demo at **[https://orleon.site/agents](https://orleon.site/agents?utm_source=github-readme)**.
+Try a live demo or request managed onboarding at **[https://orleon.site/agents](https://orleon.site/agents?utm_source=github-readme)**.
 
 ---
 
@@ -81,4 +87,4 @@ Learn more or try a live managed demo at **[https://orleon.site/agents](https://
 
 ## Security & License
 - See [SECURITY.md](SECURITY.md) for the security model and responsible disclosure.
-- Licensed under the **Apache License 2.0** ([LICENSE](LICENSE) & [NOTICE](NOTICE)).
+- Licensed under the **Apache License 2.0** ([LICENSE](LICENSE) & [NOTICE](NOTICE)). Copyright 2026 TIMKET LIMITED.
